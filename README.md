@@ -31,9 +31,6 @@ As a result, users were left without a clear way to:
 - Decide whether to continue engagement  
 - Understand the potential risk (financial, data, or time)  
 
-This highlighted a gap:  
-> There is no standardized, accessible system for evaluating the credibility of job-related content in real time.
-
 HireShield was built to address this gap by introducing a structured, AI-driven analysis layer that helps users make informed decisions based on risk signals rather than intuition alone.
 
 ---
