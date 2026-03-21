@@ -105,30 +105,19 @@ User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result
 
 ---
 
-### Security  
+### Security
 
-- **No Data Storage**  
-  All analysis happens in real-time. HireShield does not store or persist any user input.
+- **No Data Storage** — All analysis runs in real time. Nothing is persisted.
+- **PII Protection** — The system detects sensitive identifiers and avoids processing them unnecessarily.
+- **Secure API Usage** — API keys are stored in `.env` and never committed to the repository.
+- **Input Sanitization** — User inputs are preprocessed before analysis to handle malformed or malicious content.
+- **Safe Link Handling** — Suspicious links are flagged as risk signals. Users are never prompted to click them.
 
-- **PII (Personally Identifiable Information) Protection**  
-  The system detects sensitive data such as phone numbers, emails, or identifiers and avoids processing or exposing them unnecessarily during analysis.
+### Scalability
 
-- **Secure API Usage**  
-  `.env` is used locally for API keys and is not committed to the repository.
-
-- **Input Handling & Sanitization**  
-  User inputs are preprocessed before analysis to reduce risk from malformed or malicious content.
-
-- **Safe Link Handling**  
-  Suspicious links are analyzed and flagged as risk signals, users are never encouraged to click or interact with them directly.
-
----
-
-### Scalability  
-
-- Modular architecture allows easy expansion  
-- Future integration with APIs (job boards, verification systems)  
-- Extendable to backend services for scaling  
+- Modular analyzer architecture allows independent expansion of each detection module
+- Designed for future integration with external APIs (job boards, WHOIS, threat intelligence)
+- Extendable to a backend service layer without restructuring the frontend
 
 ---
 
