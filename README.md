@@ -1,4 +1,4 @@
-# 🛡️ HireShield — Protecting Job Seekers in the AI Era  
+# 🛡️ HireShield: Protecting Job Seekers in the AI Era  
 
 An AI-powered platform that helps you verify job opportunities, detect scams, and make safer career decisions before you invest your time, money, or trust.
 
