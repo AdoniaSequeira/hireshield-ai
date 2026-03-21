@@ -2,11 +2,6 @@
 
 An AI-powered platform that helps you verify job opportunities, detect scams, and make safer career decisions before you invest your time, money, or trust.
 
-![Status](https://img.shields.io/badge/Status-Live-brightgreen)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
-
 ---
 
 ## 🎥 Demo & Project Resources  
