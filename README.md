@@ -85,6 +85,22 @@ User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result
 
 ---
 
+### Alternatives Considered  
+
+- **Rule-based or keyword-only detection**  
+  Rejected because it cannot detect nuanced patterns like recruiter tone or domain spoofing  
+
+- **Single monolithic AI analyzer**  
+  Rejected in favor of modular analyzers to improve explainability and maintainability  
+
+- **Backend-only architecture**  
+  Considered for better security, but deferred to prioritize rapid prototyping and accessibility  
+
+- **UI libraries (e.g., Material UI)**  
+  Avoided to maintain design control and keep the bundle lightweight
+
+---
+
 ## ⚖️ Trade-offs
 
 | Trade-off | What I Chose | Why |
