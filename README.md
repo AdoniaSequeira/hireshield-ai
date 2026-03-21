@@ -85,19 +85,15 @@ User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result
 
 ---
 
-### Alternatives Considered  
+## 🔄 Alternatives Considered
 
-- **Rule-based or keyword-only detection**  
-  Rejected because it cannot detect nuanced patterns like recruiter tone or domain spoofing  
-
-- **Single monolithic AI analyzer**  
-  Rejected in favor of modular analyzers to improve explainability and maintainability  
-
-- **Backend-only architecture**  
-  Considered for better security, but deferred to prioritize rapid prototyping and accessibility  
-
-- **UI libraries (e.g., Material UI)**  
-  Avoided to maintain design control and keep the bundle lightweight
+| Decision | What I Considered | What I Chose | Why |
+|---|---|---|---|
+| AI Model | GPT-3.5 (cheaper, faster) | GPT-4 | Better at detecting nuanced scam patterns in real-world text |
+| Architecture | Single monolithic analyzer | Modular analyzer system | Easier to test, improve, and explain results per category |
+| Detection approach | Keyword-based flagging | AI-driven contextual analysis | Keywords miss AI-generated scams that are grammatically perfect |
+| Deployment | Backend API server | Client-side (for now) | Faster iteration — backend migration planned for production |
+| Input scope | Job postings only | Multi-input (posts, messages, links, training offers) | Users encounter scams across multiple touchpoints, not just job boards |
 
 ---
 
