@@ -65,12 +65,24 @@ HireShield is an AI-powered verification tool that analyzes job postings, recrui
 
 ## 🏗️ Design Decisions  
 
-### Tech Stack  
+### Architecture
+```
+User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result UI
+                                ├── Scam Detector
+                                ├── Ghost Job Detector
+                                ├── Recruiter Trust Analyzer
+                                ├── Link Safety Checker
+                                └── Company Credibility Evaluator
+```
 
-- **React + TypeScript** → scalable and type-safe UI  
-- **Vite** → fast, modern development experience  
-- **OpenAI GPT-4** → contextual analysis of job-related content  
-- **Kiro** → structured development using specs, hooks, and steering  
+### Tech Stack
+
+| Technology | Reason |
+|---|---|
+| React + TypeScript | Scalable, type-safe UI with strong component structure |
+| Vite | Fast modern development experience |
+| OpenAI GPT-4 | Contextual analysis of real-world job content |
+| Kiro | Structured development via specs, hooks, and steering |
 
 ---
 
