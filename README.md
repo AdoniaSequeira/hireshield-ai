@@ -40,21 +40,9 @@ Yet there is still no simple tool that helps someone verify an opportunity *befo
 
 ---
 
-## 💡 The Solution  
+## 💡  Solution Summary
 
-HireShield is an AI-powered tool that helps job seekers quickly evaluate whether an opportunity is trustworthy.
-
-Users can analyze:
-- Job postings  
-- Recruiter emails  
-- LinkedIn messages  
-- Suspicious links  
-- Training / certification offers  
-
-HireShield provides:
-- 📊 **Credibility score (0–100)**  
-- 🚩 **Risk signals**  
-- ✅ **Clear next steps**
+HireShield is an AI-powered verification tool that analyzes job postings, recruiter messages, LinkedIn outreach, and suspicious links — returning a credibility score, specific risk signals, and clear next steps.
 
 ---
 
