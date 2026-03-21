@@ -62,11 +62,6 @@ HireShield is designed for anyone navigating the job market, including:
 - 🔄 Career switchers  
 - 🌍 Anyone actively applying to jobs online  
 
-Especially those who:
-- Receive outreach via LinkedIn or email  
-- Are exploring training/certification opportunities  
-- Want to verify opportunities before applying
-
 ---
 
 ## 💡 The Solution  
