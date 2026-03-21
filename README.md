@@ -283,3 +283,7 @@ If I continue building HireShield, I would:
 git clone https://github.com/yourusername/hireshield-ai.git
 cd hireshield-ai
 
+### 2. Install Dependencies  
+
+```bash
+npm install
