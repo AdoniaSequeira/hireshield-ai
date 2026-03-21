@@ -51,8 +51,6 @@ This leads to:
 - ⏳ Time wasted on ghost jobs  
 - 😞 Emotional stress and uncertainty  
 
-Traditional advice like “watch for bad grammar” simply doesn work anymore.
-
 ---
 
 ## 👥 Target Users  
