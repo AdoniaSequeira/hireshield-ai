@@ -196,51 +196,43 @@ The modular architecture was designed specifically to support these as drop-in a
 
 ## 📚 Learning Journey  
 
-### Challenges  
+<details>
+<summary><strong>Biggest Challenges</strong></summary>
 
-Building HireShield was very different from building a typical project because the inputs were messy and unpredictable. I wasn’t working with clean datasets — I was working with real-world job content.
+**Making AI outputs consistent**
+The same type of job message could produce slightly different results across runs. I resolved this by tightening input preprocessing and adding structured output constraints to the prompts.
 
-Some of the biggest challenges were:
+**Handling real-world inputs**
+Users paste anything — vague one-liners, 800-word job descriptions, forwarded LinkedIn threads. Designing a system that adapts gracefully to all of these took far more iteration than expected.
 
-- **Making AI outputs consistent**  
-  The same type of job message could sometimes produce slightly different results. I had to refine how inputs were structured and how responses were interpreted.
+**Differentiating scams vs ghost jobs**
+Not everything harmful is a scam. Ghost jobs waste time and create false hope — but they're a different problem requiring different signals and different advice. Conflating them produces worse guidance for both.
 
-- **Handling real-world inputs**  
-  Users could paste anything — a LinkedIn message, a job description, or even a vague training offer. Designing a system that adapts to all of these inputs was challenging.
+**Designing results that feel helpful, not overwhelming**
+A score of 42/100 means nothing without context. The work wasn't just detection — it was translation. Users needed to understand *why* and know *what to do next*, not just see a number.
 
-- **Differentiating scams vs ghost jobs**  
-  This was a key insight from my experience in career services. Not everything harmful is a scam — some opportunities just waste time and create false hope.
+</details>
 
-- **Designing results that feel helpful, not overwhelming**  
-  I didn’t want users to just see “risky” or “safe.” I wanted them to understand *why* and know what to do next.
+<details>
+<summary><strong>What I Learned</strong></summary>
 
----
+- Real user problems produce better products than abstract technical ideas
+- AI needs structure to be reliable — preprocessing, output constraints, and clear prompts matter as much as the model itself
+- Explainability builds user trust more than accuracy alone
+- Iteration on real inputs beats hypothetical test cases every time
 
-### What I Learned  
+</details>
 
-- **Real user problems matter more than perfect features**  
-  This project was shaped by actual student experiences, not just technical ideas.
+<details>
+<summary><strong>What I'd Do Differently</strong></summary>
 
-- **AI needs structure to be reliable**  
-  Good prompts alone are not enough — preprocessing, clear outputs, and constraints matter a lot.
+- Move API calls server-side from the start — retrofitting this is harder than building it right
+- Integrate external verification APIs (WHOIS, VirusTotal) earlier in the process
+- Define the scoring rubric more precisely before building the aggregator
+- Add user input logging (anonymized, opt-in) to improve detection over time
 
-- **Explainability builds trust**  
-  Users are more likely to trust the system when they understand the reasoning behind the results.
+</details>
 
-- **Iteration is everything**  
-  The best improvements came from testing different inputs and refining the system step by step.
-
----
-
-## 🔄 What I’d Do Differently  
-
-If I continue building HireShield, I would:
-
-- Integrate external APIs for **domain verification and company validation**  
-- Improve **ghost job detection** using real job activity signals  
-- Expand **LinkedIn and recruiter verification workflows**  
-- Strengthen detection for **training and certification scams**  
-- Add a system to help users **track and manage analyzed opportunities**  
 
 ---
 
