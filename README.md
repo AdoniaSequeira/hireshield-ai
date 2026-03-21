@@ -58,15 +58,20 @@ HireShield provides:
 
 ---
 
-## 🔑 Key Features  
+## 🔑 Key Features
 
-- 🔍 **Job Posting Analysis** — detect suspicious patterns and inconsistencies  
-- 💼 **LinkedIn Message Analysis** — identify fake recruiters and impersonation  
-- 🎓 **Training / Certification Scam Detection** — flag “pay-to-get-hired” offers  
-- 🔗 **Link Safety Analysis** — detect phishing or malicious links  
-- 🏢 **Company Credibility Signals** — evaluate legitimacy indicators  
-- 📋 **Copy Analysis Button** — easily copy results for reference or sharing  
-- 🔐 **Privacy-first Design** — no user data stored  
+| Feature | Description |
+|---|---|
+| 🔍 Job Posting Analysis | Detect suspicious patterns and inconsistencies in job descriptions |
+| 💼 LinkedIn Message Analysis | Identify fake recruiters and impersonation attempts |
+| 🎓 Certification Scam Detection | Flag "pay-to-get-hired" training schemes |
+| 🔗 Link Safety Analysis | Detect phishing patterns and malicious redirect chains |
+| 🏢 Company Credibility Signals | Evaluate legitimacy indicators including domain and online presence |
+| 📊 Credibility Score (0–100) | A clear, readable trust signal with full reasoning |
+| ✅ Actionable Next Steps | Guidance on what to do — whether to proceed, research further, or report |
+| 📋 Copy Analysis Button | Easily copy results for reference or sharing |
+| 🔐 Privacy-First Design | No user data stored. All analysis runs in real time |
+
 
 ---
 
