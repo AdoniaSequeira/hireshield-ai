@@ -195,55 +195,68 @@ The modular architecture was designed specifically to support these as drop-in a
 
 ---
 
-## 📚 Learning Journey  
+## 📚 Learning Journey & Forward Thinking
 
-<details>
-<summary><strong>Biggest Challenges</strong></summary>
+### 💥 Biggest Challenges & How I Overcame Them
 
-**Making AI outputs consistent**
-The same type of job message could produce slightly different results across runs. I resolved this by tightening input preprocessing and adding structured output constraints to the prompts.
-
-**Handling real-world inputs**
-Users paste anything — vague one-liners, 800-word job descriptions, forwarded LinkedIn threads. Designing a system that adapts gracefully to all of these took far more iteration than expected.
-
-**Differentiating scams vs ghost jobs**
-Not everything harmful is a scam. Ghost jobs waste time and create false hope — but they're a different problem requiring different signals and different advice. Conflating them produces worse guidance for both.
-
-**Designing results that feel helpful, not overwhelming**
-A score of 42/100 means nothing without context. The work wasn't just detection — it was translation. Users needed to understand *why* and know *what to do next*, not just see a number.
-
-</details>
-
-<details>
-<summary><strong>What I Learned</strong></summary>
-
-- Real user problems produce better products than abstract technical ideas
-- AI needs structure to be reliable — preprocessing, output constraints, and clear prompts matter as much as the model itself
-- Explainability builds user trust more than accuracy alone
-- Iteration on real inputs beats hypothetical test cases every time
-
-</details>
-
-<details>
-<summary><strong>What I'd Do Differently</strong></summary>
-
-- Move API calls server-side from the start — retrofitting this is harder than building it right
-- Integrate external verification APIs (WHOIS, VirusTotal) earlier in the process
-- Define the scoring rubric more precisely before building the aggregator
-- Add user input logging (anonymized, opt-in) to improve detection over time
-
-</details>
-
+| Challenge | How I Overcame It |
+|---|---|
+| Inconsistent AI outputs — same input, slightly different results across runs | Tightened input preprocessing and added structured output constraints to prompts |
+| Handling messy real-world inputs — vague one-liners, 800-word job posts, forwarded LinkedIn threads | Built adaptive preprocessing layer and tested extensively on real job content, not synthetic examples |
+| Differentiating scams vs ghost jobs — two different harms requiring different signals and advice | Separated them into independent detection modules with distinct scoring logic and next steps |
+| Making results feel helpful, not overwhelming — a score of 42/100 means nothing alone | Shifted focus from detection to translation — every score comes with *why* and *what to do next* |
 
 ---
 
-## 🚀 Future Plans  
+### 🧠 Skills Gained
 
-- 🌐 **Browser extension** to analyze job posts directly on LinkedIn and job platforms  
-- 📱 **Mobile-friendly experience or app**  
-- 🚨 **User reporting system** for suspicious opportunities  
-- 🔗 **Integration with job boards and verification systems**  
-- 🧠 **Smarter multi-modal analysis** (images, screenshots, offer letters)  
+- Structuring AI prompts for consistent, reliable outputs in production-like conditions
+- Designing explainable AI systems where reasoning matters as much as the result
+- Balancing rapid iteration (vibe coding) with structured thinking (spec-driven development)
+- Building modular systems that are testable, expandable, and easy to reason about
+
+---
+
+### 📖 Resources That Helped
+
+- **Kiro spec-driven workflow** — forced clarity before writing a single line of code
+- **Real student cases from career services** — grounded every design decision in actual user behavior
+- **OpenAI prompt engineering docs** — critical for getting consistent structured outputs
+- **FTC & FBI IC3 reports** — shaped understanding of how job scams actually operate at scale
+
+---
+
+### 🔄 What I'd Do Differently
+
+- Move API calls server-side from the start — retrofitting security is harder than building it right
+- Integrate external APIs (WHOIS, VirusTotal) earlier — they would have improved detection from day one
+- Define the scoring rubric precisely before building the aggregator — ambiguity here caused rework
+- Add anonymized, opt-in input logging early — real usage data would have accelerated improvement
+
+---
+
+### 🚀 Future Enhancements & Scaling Plans
+
+| Enhancement | Impact |
+|---|---|
+| 🌐 Browser extension | Analyze job posts directly on LinkedIn and job boards — in context, not after the fact |
+| 📱 Mobile app | Reach job seekers applying on the go |
+| 🚨 Community reporting system | Crowdsource suspicious job flags to improve detection for everyone |
+| 🔗 Job board integrations | Direct API connections to LinkedIn, Indeed, Glassdoor |
+| 🧠 Multi-modal analysis | Analyze screenshots, offer letter PDFs, and image-based job posts |
+| 🔒 Secure backend | Move API logic server-side — essential for production scale |
+
+---
+
+### 💬 Feedback Received
+
+> *"I didn't know there was a way to check if a job was real before applying — I just assumed everything on LinkedIn was legitimate."*
+> — University student, career services session
+
+> *"The explanation of why something is risky is more useful than just being told it's suspicious."*
+> — Early tester feedback
+
+This confirmed the core design decision: **guidance matters more than detection alone.** (images, screenshots, offer letters)  
 
 ---
 
