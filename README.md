@@ -103,13 +103,10 @@ User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result
 
 ## ⚖️ Trade-offs
 
-| Trade-off | What I Chose | Why |
+| Trade-off | Decision | Reasoning |
 |---|---|---|
-| Accuracy vs Cost | Higher accuracy | OpenAI catches nuanced patterns (domain spoofing, recruiter tone) that keyword checks miss — worth the API cost |
-| Simplicity vs Explainability | Explainability | Multiple analyzers let users see *why* something is risky, not just *that* it is — trust through transparency |
-| Speed vs Depth | Deeper analysis | A slight delay is worth catching training scams, ghost jobs, and fake recruiter intent that fast checks would miss |
-| Client-Side vs Backend Security | Client-side (for now) | Prioritized rapid development — production version moves API logic to a secure backend |
-| Generalization vs Specialization | Generalization | One tool for job posts, LinkedIn messages, links, and training offers — flexibility over fragmentation |
+| Cost vs Performance | Chose performance | Used OpenAI GPT-4 over cheaper models — higher API cost per analysis but significantly better detection of nuanced scam patterns like domain spoofing and recruiter tone |
+| Simplicity vs Features | Chose features | Multiple independent analyzers (scam, ghost job, recruiter, link, company) adds complexity but gives users specific, explainable results instead of a single vague verdict |
 
 ---
 
