@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Preprocessor Integrity Check",
+  "description": "When preprocessor.ts is edited, checks that trimming, whitespace normalization, and text cleaning logic are still present. Warns if any sanitization step appears to be missing.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/lib/preprocessor.ts"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review the current state of src/lib/preprocessor.ts and verify that all three sanitization steps are still present and functional:\n1. Trimming leading and trailing whitespace (e.g. .trim())\n2. Normalizing line breaks and whitespace (e.g. replacing \\r\\n, collapsing multiple spaces)\n3. General text cleaning or standardization before passing to analyzers\n\nIf any of these are missing or appear to have been accidentally removed, warn the user with a clear message explaining what is missing and suggest restoring it. Keep the message concise and non-blocking."
+  }
+}
