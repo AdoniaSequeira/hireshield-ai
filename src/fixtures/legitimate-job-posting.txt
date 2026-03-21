@@ -1,0 +1,17 @@
+Software Engineer II — Payments Platform
+Stripe | San Francisco, CA (Hybrid)
+
+We're looking for a Software Engineer to join our Payments Platform team. You'll work on the core infrastructure that processes billions of dollars in transactions annually.
+
+Responsibilities:
+- Design and implement scalable payment processing systems
+- Collaborate with product and design teams on new payment features
+- Participate in on-call rotation for production systems
+
+Requirements:
+- 3+ years of software engineering experience
+- Proficiency in Go, Java, or Python
+- Experience with distributed systems
+
+Compensation: $160,000–$200,000 base + equity + benefits
+Apply at: https://stripe.com/jobs/listing/software-engineer-ii-payments
