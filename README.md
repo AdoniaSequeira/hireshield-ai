@@ -283,13 +283,3 @@ If I continue building HireShield, I would:
 git clone https://github.com/yourusername/hireshield-ai.git
 cd hireshield-ai
 
-2. Install Dependencies
-npm install
-3. Set Up Environment Variables
-
-Create a .env file in the root directory:
-
-VITE_OPENAI_API_KEY=your_key_here
-4. Run the Application
-npm run dev
-
