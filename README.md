@@ -19,9 +19,8 @@ Job scams today don't look like scams. With AI, fraudsters generate polished rec
 
 The result:
 
-- 💸 **$501M lost** to job scams in 2024 — up from $90M in 2020 *(FTC, 2024)*
+- 💸 **$501M lost** to job scams in 2024, a huge jump from $90M in 2020 (FTC, 2024).
 - 👤 **1 in 3 U.S. adults** have encountered a job scam *(Norton, 2025)*
-- 👻 **~27% of online job postings** are ghost listings with no real hiring intent *(ResumeUp.AI, 2025)*
 
 Yet there is still no simple tool that helps someone verify an opportunity *before* they engage with it.
 
