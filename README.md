@@ -121,68 +121,76 @@ User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result
 
 ---
 
-## 🤖 How I Used Kiro  
+## 🤖 How I Used Kiro
 
-### Vibe Coding  
-I was first introduced to Kiro during AWS re:Invent and explored it further during the AWS ReachBack cohort. HireShield was built heavily through vibe coding — starting with ideas from real student problems I saw in career services and quickly turning them into working features.  
+<details>
+<summary><strong>Vibe Coding</strong></summary>
 
-I used Kiro to:
-- Prototype the input flow (job posts, LinkedIn messages, links, training offers)  
-- Build UI components like the analysis view, score display, and result cards  
-- Iterate on analyzer logic quickly by testing real-world examples  
+I was introduced to Kiro at AWS re:Invent and explored it further during the AWS ReachBack cohort. HireShield was built heavily through vibe coding — starting from real problems I observed in university career services and rapidly turning them into working features.
 
-This allowed me to move fast and continuously refine the experience based on how real users would interact with it.
+**Best moments:**
+- Prototyping the full input-to-result flow (job posts → analyzer → score display) in a single session
+- Generating the result card UI components with score visualization and risk signal layout
+- Quickly iterating on analyzer logic by feeding real-world job postings and LinkedIn messages as test inputs
 
----
+This allowed me to move fast and continuously refine the experience based on how actual users would interact with it.
 
-### Agent Hooks  
-I used hooks to reduce repetitive steps and maintain consistency while building. As I kept iterating on different analyzers and UI states, hooks helped keep the workflow smoother and more structured.  
+</details>
 
-This was especially useful when:
-- Updating multiple components during UI refinements  
-- Keeping logic consistent across analysis modules  
-- Iterating quickly without losing track of changes  
+<details>
+<summary><strong>Agent Hooks</strong></summary>
 
----
+I used hooks to reduce repetitive steps and maintain consistency across iterations — particularly useful when updating multiple components simultaneously.
 
-### Spec-Driven Development  
-Alongside vibe coding, I used Kiro’s spec-driven workflow to structure HireShield more clearly.  
+**Specific workflows automated:**
+- Re-running the analysis preview automatically whenever the input type switched (e.g., job posting → recruiter message) — eliminating manual re-testing of every UI state
+- Keeping scoring logic consistent across all analyzer modules during rapid iteration
+- Triggering component updates across the result view when I refactored the score aggregation layer
 
-I defined:
-- **Requirements** → What problem I’m solving (job scams, ghost jobs, LinkedIn risks)  
-- **Design** → Modular analyzer system and scoring approach  
-- **Tasks** → Step-by-step implementation  
+Without hooks, these cross-cutting changes would have required manual coordination across multiple files every iteration.
 
-This helped me:
-- Break down a complex idea into manageable pieces  
-- Avoid rework when adding new features  
-- Keep the system scalable as I added more analysis types  
+</details>
 
-Compared to pure vibe coding, this gave the project much more clarity and direction.
+<details>
+<summary><strong>Spec-Driven Development</strong></summary>
 
----
+Alongside vibe coding, I used Kiro's spec-driven workflow to structure HireShield more clearly.
 
-### Steering Docs  
-Steering played a key role in shaping how HireShield communicates with users.  
+**How I structured specs:**
+```
+Requirements → What problem I'm solving (job scams, ghost jobs, LinkedIn risks)
+Design       → Modular analyzer system and scoring approach
+Tasks        → Step-by-step implementation per analyzer module
+```
 
-Instead of giving absolute answers like “this is a scam,” I guided the system to:
-- Use cautious, trust-building language  
-- Explain *why* something is risky  
-- Provide actionable next steps  
+**How it compared to vibe coding:**
 
-This was important because the goal of HireShield is not just detection, but helping users feel informed and confident in their decisions.
+Vibe coding was fast but occasionally produced features that didn't connect cleanly. Spec-driven development forced me to think through edge cases — like how to handle inputs that were *both* a ghost job *and* a scam — before writing code. The combination of both approaches gave me speed *and* structure.
 
----
+</details>
 
-### MCP  
-I did not deeply integrate MCP in this version, but through working on HireShield, I identified strong opportunities for it.  
+<details>
+<summary><strong>Steering Docs</strong></summary>
 
-In future iterations, MCP could enable:
-- Domain verification (WHOIS, domain age, spoof detection)  
-- Integration with threat intelligence APIs  
-- Real-time company and recruiter validation  
+Steering played a critical role in shaping how HireShield communicates results to users.
 
-This would take HireShield from a smart analyzer to a more fully connected verification system.
+**The core challenge:** AI naturally gives confident, binary answers. Job scam detection requires nuance — a 60/100 score means something very different from a 20/100.
+
+**Strategy that worked best:** I steered the model away from absolute language ("this is a scam") toward trust-building, explanatory language ("this message contains three signals commonly associated with recruitment fraud — here's what to check next"). This made results feel informative rather than alarming, which is essential when users are already anxious about their job search.
+
+</details>
+
+<details>
+<summary><strong>MCP</strong></summary>
+
+MCP was not deeply integrated in this version. However, building HireShield surfaced two high-value integration points scoped for the next iteration:
+
+1. **WHOIS / Domain Verification** — automating domain age and registration checks, currently the single most reliable signal in the analyzer
+2. **VirusTotal Link API** — replacing the current heuristic-based link checker with real threat intelligence data
+
+The modular architecture was designed specifically to support these as drop-in additions. These MCP connections would take HireShield from a smart analyzer to a fully connected verification system.
+
+</details>
 
 ---
 
