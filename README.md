@@ -69,9 +69,9 @@ HireShield is an AI-powered verification tool that analyzes job postings, recrui
 User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result UI
                                 ├── Scam Detector
                                 ├── Ghost Job Detector
-                                ├── Recruiter Trust Analyzer
+                                ├── Linkedin Message Analyzer
                                 ├── Link Safety Checker
-                                └── Company Credibility Evaluator
+                                └── Training Scam Evaluator
 ```
 
 ### Tech Stack
