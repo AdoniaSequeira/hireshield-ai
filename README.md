@@ -80,9 +80,6 @@ HireShield provides:
 - 🚩 **Risk signals**  
 - ✅ **Clear next steps**
 
-It also distinguishes between:
-- **Scams → financial or data risk**  
-
 ---
 
 ## 🔑 Key Features  
