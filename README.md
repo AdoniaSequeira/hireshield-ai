@@ -56,7 +56,7 @@ HireShield is an AI-powered verification tool that analyzes job postings, recrui
 | 🔗 Link Safety Analysis | Detect phishing patterns and malicious redirect chains |
 | 🏢 Company Credibility Signals | Evaluate legitimacy indicators including domain and online presence |
 | 📊 Credibility Score (0–100) | A clear, readable trust signal with full reasoning |
-| ✅ Actionable Next Steps | Guidance on what to do — whether to proceed, research further, or report |
+| ✅ Actionable Next Steps | Guidance on what to do that is whether to proceed, research further, or report |
 | 📋 Copy Analysis Button | Easily copy results for reference or sharing |
 | 🔐 Privacy-First Design | No user data stored. All analysis runs in real time |
 
