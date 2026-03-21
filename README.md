@@ -13,8 +13,6 @@ An AI-powered platform that helps you verify job opportunities, detect scams, an
 
 ## 💭 Why I Built HireShield  
 
-## 💭 Why I Built HireShield  
-
 HireShield was inspired by patterns I consistently observed while working in university career services for nearly two years, where students frequently encountered unclear or potentially risky job opportunities.
 
 From a systems perspective, the problem was not just the presence of scams, but the **lack of reliable signals to evaluate opportunity credibility** in modern hiring workflows.
