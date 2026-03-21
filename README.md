@@ -35,8 +35,8 @@ Yet there is still no simple tool that helps someone verify an opportunity *befo
 |---|---|
 | 🎓 Students & recent graduates | High target rate, limited experience spotting scams |
 | 💼 Early-career professionals | Actively applying, often trusting of recruiter outreach |
-| 🔄 Career switchers | Unfamiliar with new industry norms — easier to deceive |
-| 🌍 Anyone applying online | Job search has moved online — so have the scams |
+| 🔄 Career switchers | Unfamiliar with new industry norms, easier to deceive |
+| 🌍 Anyone applying online | Job search has moved online & so have the scams |
 
 ---
 
