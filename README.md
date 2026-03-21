@@ -48,7 +48,6 @@ With AI, scammers can:
 This leads to:
 - 💸 Financial loss (training fees, fake onboarding costs)  
 - 🔐 Identity/data risks  
-- ⏳ Time wasted on ghost jobs  
 - 😞 Emotional stress and uncertainty  
 
 ---
