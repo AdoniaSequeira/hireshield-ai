@@ -139,7 +139,7 @@ HireShield provides:
   User inputs are preprocessed before analysis to reduce risk from malformed or malicious content.
 
 - **Safe Link Handling**  
-  Suspicious links are analyzed and flagged as risk signals — users are never encouraged to click or interact with them directly.
+  Suspicious links are analyzed and flagged as risk signals, users are never encouraged to click or interact with them directly.
 
 ---
 
@@ -150,8 +150,6 @@ HireShield provides:
 - Extendable to backend services for scaling  
 
 ---
-
-## 🤖 How I Used Kiro  
 
 ## 🤖 How I Used Kiro  
 
