@@ -13,21 +13,30 @@ An AI-powered platform that helps you verify job opportunities, detect scams, an
 
 ## 💭 Why I Built HireShield  
 
-HireShield comes directly from my experience working in university career services for almost 2 years. I constantly saw students navigating confusing, stressful, and sometimes harmful job search situations.  
-- Some had already paid for “training” programs that promised jobs  
-- Some were unsure if a recruiter reaching out on LinkedIn was real  
-- Some were applying to roles that looked legitimate but never led anywhere  
+## 💭 Why I Built HireShield  
 
-What really stood out was the **uncertainty after these moments**.  
+HireShield was inspired by patterns I consistently observed while working in university career services for nearly two years, where students frequently encountered unclear or potentially risky job opportunities.
 
-People didn’t know:
-- if they had been scammed  
-- if they should continue engaging  
-- or what to do next  
+From a systems perspective, the problem was not just the presence of scams, but the **lack of reliable signals to evaluate opportunity credibility** in modern hiring workflows.
 
-And the hardest part?  
+Common scenarios included:
+- “Training” or certification programs requiring upfront payment before employment  
+- LinkedIn outreach from recruiters with unverifiable identities  
+- Job postings that appeared legitimate but lacked real hiring intent (ghost jobs)  
 
-These opportunities often looked like *hope*.  
+What made these cases challenging was that they **passed traditional validation heuristics**:
+- Well-written communication (often AI-generated)  
+- Real company names or impersonation   
+
+As a result, users were left without a clear way to:
+- Assess whether an opportunity was trustworthy  
+- Decide whether to continue engagement  
+- Understand the potential risk (financial, data, or time)  
+
+This highlighted a gap:  
+> There is no standardized, accessible system for evaluating the credibility of job-related content in real time.
+
+HireShield was built to address this gap by introducing a structured, AI-driven analysis layer that helps users make informed decisions based on risk signals rather than intuition alone.
 
 ---
 
