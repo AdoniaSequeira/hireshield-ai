@@ -275,25 +275,43 @@ If I continue building HireShield, I would:
 
 ---
 
-## ⚙️ Setup Instructions  
+## ⚙️ Setup Instructions
 
-### 1. Clone the Repository  
-
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/yourusername/hireshield-ai.git
 cd hireshield-ai
+```
 
----
-
-### 2. Install Dependencies  
-
+### 2. Install Dependencies
 ```bash
 npm install
+```
 
----
-### 3. Set Up Environment Variables  
+### 3. Set Up Environment Variables
 
 Create a `.env` file in the root directory:
-
 ```env
 VITE_OPENAI_API_KEY=your_key_here
+```
+
+### 4. Run the Application
+```bash
+npm run dev
+```
+
+---
+
+## 📁 Notes
+
+- `.env` is not included for security reasons
+- `.env.example` is provided as a template
+- `.kiro/` is included at the root to demonstrate specs, hooks, and steering usage
+
+---
+
+## 🌍 Final Thought
+
+HireShield is not just a tool — it's something I built after seeing real people struggle with uncertainty during their job search.
+
+If it helps even one person avoid a scam, save their time, or feel more confident about an opportunity, then it's already doing its job.
