@@ -250,12 +250,12 @@ The modular architecture was designed specifically to support these as drop-in a
 ### 💬 Feedback Received
 
 > *"I didn't know there was a way to check if a job was real before applying — I just assumed everything on LinkedIn was legitimate."*
-> — University student, career services session
+> — University student, testing session
 
 > *"The explanation of why something is risky is more useful than just being told it's suspicious."*
 > — Early tester feedback
 
-This confirmed the core design decision: **guidance matters more than detection alone.** (images, screenshots, offer letters)  
+This confirmed the core design decision: **guidance matters more than detection alone.**
 
 ---
 
