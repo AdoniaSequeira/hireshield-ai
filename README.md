@@ -86,22 +86,15 @@ User Input → Preprocessor → Analyzer Modules → Score Aggregator → Result
 
 ---
 
-### Trade-offs  
+## ⚖️ Trade-offs
 
-- **Accuracy vs Cost**  
-  HireShield uses OpenAI to analyze real-world inputs like LinkedIn messages, job postings, and training offers. This significantly improves detection of nuanced scam patterns (e.g., domain spoofing, recruiter tone, hidden payment intent), but introduces API usage costs per analysis. I chose higher accuracy and real-world usefulness over minimizing cost.
-
-- **Simplicity vs Explainability**  
-  Instead of a single AI verdict, HireShield uses multiple analyzers (scam signals, recruiter trust, link safety, company credibility). This makes the system more complex internally, but allows users to see *why* something is risky rather than just being told it is. The goal was to build trust through transparency.
-
-- **Speed vs Depth**  
-  Each analysis involves preprocessing + structured AI evaluation across different signals. This adds a slight delay compared to basic keyword checks, but enables deeper insights such as identifying training scams, fake recruiter intent, or inconsistencies in job descriptions. I prioritized meaningful analysis over instant but shallow results.
-
-- **Client-side AI vs Backend Security**  
-  HireShield runs primarily on the client side using environment variables for simplicity and faster iteration. This improves accessibility and keeps the architecture lightweight, but exposes API usage at the frontend level. For this version, I prioritized ease of use and rapid development, with the understanding that a production version would move this logic to a secure backend.
-
-- **Generalization vs Specialization**  
-  HireShield is designed to handle multiple input types (job postings, LinkedIn messages, emails, links, training offers) in a single workflow. This makes it broadly useful, but requires balancing general detection logic with scenario-specific signals. I chose flexibility so users can analyze anything in one place rather than building separate tools for each case.
+| Trade-off | What I Chose | Why |
+|---|---|---|
+| Accuracy vs Cost | Higher accuracy | OpenAI catches nuanced patterns (domain spoofing, recruiter tone) that keyword checks miss — worth the API cost |
+| Simplicity vs Explainability | Explainability | Multiple analyzers let users see *why* something is risky, not just *that* it is — trust through transparency |
+| Speed vs Depth | Deeper analysis | A slight delay is worth catching training scams, ghost jobs, and fake recruiter intent that fast checks would miss |
+| Client-Side vs Backend Security | Client-side (for now) | Prioritized rapid development — production version moves API logic to a secure backend |
+| Generalization vs Specialization | Generalization | One tool for job posts, LinkedIn messages, links, and training offers — flexibility over fragmentation |
 
 ---
 
