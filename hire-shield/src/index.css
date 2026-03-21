@@ -1,0 +1,237 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  background: #07070f;
+  color: #f1f0ff;
+  font-family: 'Inter', 'SF Pro Display', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+textarea::placeholder {
+  color: #6b7280;
+}
+
+textarea {
+  color-scheme: dark;
+}
+
+button:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes orbFloat {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50%       { transform: translateY(-30px) scale(1.04); }
+}
+
+@keyframes orbFloat2 {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50%       { transform: translateY(20px) scale(0.97); }
+}
+
+@keyframes ghostPulse {
+  0%, 100% { opacity: 0.07; transform: translate(-50%, -50%) scale(1); }
+  50%       { opacity: 0.13; transform: translate(-50%, -50%) scale(1.06); }
+}
+
+@keyframes dotBlink {
+  0%, 20%  { content: '.';   }
+  40%      { content: '..';  }
+  60%, 100%{ content: '...'; }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loading-dots::after {
+  content: '';
+  animation: dotBlink 1.4s steps(1) infinite;
+  display: inline-block;
+  width: 1.5ch;
+  text-align: left;
+}
+
+.validation-banner {
+  animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes ghostFloat {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-10px); }
+}
+
+.ghost-deco {
+  position: absolute;
+  font-size: 2.2rem;
+  opacity: 0.1;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px rgba(139, 92, 246, 0.5));
+  animation: ghostFloat 5s ease-in-out infinite;
+  user-select: none;
+  z-index: 0;
+}
+
+.ghost-deco-left {
+  top: 0.5rem;
+  left: 0.5rem;
+  animation-delay: 0s;
+}
+
+.ghost-deco-right {
+  top: 0.5rem;
+  right: 0.5rem;
+  animation-delay: 2.5s;
+}
+
+.chip-btn:hover:not(:disabled) {
+  background: rgba(124, 58, 237, 0.18) !important;
+  border-color: rgba(139, 92, 246, 0.6) !important;
+  color: #c4b5fd !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.2) !important;
+}
+
+.submit-btn:hover:not(:disabled) {
+  filter: brightness(1.15);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(124, 58, 237, 0.55) !important;
+}
+
+.submit-btn:active:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.module-card:hover {
+  border-color: rgba(124, 58, 237, 0.45) !important;
+  background: #1c1c2e !important;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.12) !important;
+}
+
+.reset-btn:hover {
+  border-color: rgba(139, 92, 246, 0.5) !important;
+  color: #c4b5fd !important;
+  background: rgba(124, 58, 237, 0.08) !important;
+}
+
+.spinner-border {
+  animation: spin 0.7s linear infinite;
+}
+
+.results-fadein {
+  animation: fadeInUp 0.45s ease both;
+}
+
+.kiro-badge-glow {
+  animation: pulse 2.5s ease-in-out infinite;
+}
+
+.quick-guide-btn:hover {
+  border-color: rgba(139, 92, 246, 0.8) !important;
+  box-shadow: 0 0 18px rgba(124, 58, 237, 0.45) !important;
+  color: #e9d5ff !important;
+}
+
+.copy-btn:hover,
+.copy-checklist-btn:hover {
+  border-color: rgba(139, 92, 246, 0.6) !important;
+  background: rgba(124, 58, 237, 0.15) !important;
+  color: #c4b5fd !important;
+  transform: translateY(-1px);
+}
+
+.copy-btn:active,
+.copy-checklist-btn:active {
+  transform: translateY(0);
+}
+
+
+.theme-toggle-btn:hover {
+  transform: scale(1.1);
+  border-color: rgba(139, 92, 246, 0.6) !important;
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.25) !important;
+}
+
+.theme-toggle-btn:active {
+  transform: scale(0.95);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .theme-toggle-btn {
+    top: 1rem !important;
+    right: 1rem !important;
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 1.2rem !important;
+  }
+  
+  /* Adjust card padding on mobile */
+  body {
+    font-size: 14px;
+  }
+  
+  /* Make chips wrap better on mobile */
+  .chip-btn {
+    font-size: 0.75rem !important;
+    padding: 0.25rem 0.8rem !important;
+  }
+  
+  /* Better button sizing on mobile */
+  .submit-btn {
+    font-size: 0.95rem !important;
+    padding: 0.9rem !important;
+  }
+  
+  /* Adjust navbar on mobile */
+  .reset-btn, .copy-btn {
+    font-size: 0.8rem !important;
+    padding: 0.4rem 0.9rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Extra small screens */
+  .theme-toggle-btn {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 1.1rem !important;
+  }
+  
+  .chip-btn {
+    font-size: 0.7rem !important;
+    padding: 0.2rem 0.7rem !important;
+  }
+}
