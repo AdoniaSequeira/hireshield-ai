@@ -7,7 +7,7 @@ An AI-powered platform that helps you verify job opportunities, detect scams, an
 ## 🎥 Demo & Project Resources  
 
 👉 **Demo Video:** [Watch HireShield in Action](https://www.youtube.com/watch?v=fjduEb7Ai-M)  
-👉 **Presentation (Hackathon Deck):** [View HireShield Presentation]([./HireShield_Presentation.pdf](https://www.canva.com/design/DAHEg3KnkLc/wXJIABBpX45PbzVd2tEoUw/view?utm_content=DAHEg3KnkLc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h803fddf8d6))
+👉 **Presentation (Hackathon Deck):** [View HireShield Presentation]([YOUR_CANVA_LINK](https://www.canva.com/design/DAHEg3KnkLc/wXJIABBpX45PbzVd2tEoUw/view?utm_content=DAHEg3KnkLc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h803fddf8d6))
 
 ---
 
