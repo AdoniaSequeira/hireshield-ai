@@ -11,44 +11,19 @@ An AI-powered platform that helps you verify job opportunities, detect scams, an
 
 ---
 
-## 💭 Why I Built HireShield  
+## 📌 Project Overview
 
-HireShield was inspired by patterns I consistently observed while working in university career services for nearly two years, where students frequently encountered unclear or potentially risky job opportunities.
+### The Problem
 
-From a systems perspective, the problem was not just the presence of scams, but the **lack of reliable signals to evaluate opportunity credibility** in modern hiring workflows.
+Job scams today don't look like scams. With AI, fraudsters generate polished recruiter messages, mimic real companies, and create convincing LinkedIn outreach that bypasses every traditional red flag.
 
-Common scenarios included:
-- “Training” or certification programs requiring upfront payment before employment  
-- LinkedIn outreach from recruiters with unverifiable identities  
-- Job postings that appeared legitimate but lacked real hiring intent (ghost jobs)  
+The result:
 
-What made these cases challenging was that they **passed traditional validation heuristics**:
-- Well-written communication (often AI-generated)  
-- Real company names or impersonation   
+- 💸 **$501M lost** to job scams in 2024 — up from $90M in 2020 *(FTC, 2024)*
+- 👤 **1 in 3 U.S. adults** have encountered a job scam *(Norton, 2025)*
+- 👻 **~27% of online job postings** are ghost listings with no real hiring intent *(ResumeUp.AI, 2025)*
 
-As a result, users were left without a clear way to:
-- Assess whether an opportunity was trustworthy  
-- Decide whether to continue engagement  
-- Understand the potential risk (financial, data, or time)  
-
-HireShield was built to address this gap by introducing a structured, AI-driven analysis layer that helps users make informed decisions based on risk signals rather than intuition alone.
-
----
-
-## 🚨 The Problem  
-
-Job scams today are no longer obvious.  
-
-With AI, scammers can:
-- Write perfectly polished recruiter messages  
-- Mimic real companies and job descriptions  
-- Create convincing LinkedIn outreach  
-- Design fake training or certification programs tied to job offers  
-
-This leads to:
-- 💸 Financial loss (training fees, fake onboarding costs)  
-- 🔐 Identity/data risks  
-- 😞 Emotional stress and uncertainty  
+Yet there is still no simple tool that helps someone verify an opportunity *before* they engage with it.
 
 ---
 
