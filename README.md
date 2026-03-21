@@ -203,7 +203,6 @@ The modular architecture was designed specifically to support these as drop-in a
 |---|---|
 | Inconsistent AI outputs — same input, slightly different results across runs | Tightened input preprocessing and added structured output constraints to prompts |
 | Handling messy real-world inputs — vague one-liners, 800-word job posts, forwarded LinkedIn threads | Built adaptive preprocessing layer and tested extensively on real job content, not synthetic examples |
-| Differentiating scams vs ghost jobs — two different harms requiring different signals and advice | Separated them into independent detection modules with distinct scoring logic and next steps |
 | Making results feel helpful, not overwhelming — a score of 42/100 means nothing alone | Shifted focus from detection to translation — every score comes with *why* and *what to do next* |
 
 ---
