@@ -13,7 +13,7 @@ An AI-powered platform that helps you verify job opportunities, detect scams, an
 
 ## 📌 Project Overview
 
-### The Problem
+### 🚩 The Problem
 
 Job scams today don't look like scams. With AI, fraudsters generate polished recruiter messages, mimic real companies, and create convincing LinkedIn outreach that bypasses every traditional red flag.
 
@@ -29,12 +29,14 @@ Yet there is still no simple tool that helps someone verify an opportunity *befo
 
 ## 👥 Target Users  
 
-HireShield is designed for anyone navigating the job market, including:
+### Target Users
 
-- 🎓 Students and recent graduates  
-- 💼 Early-career professionals  
-- 🔄 Career switchers  
-- 🌍 Anyone actively applying to jobs online  
+| User | Why They Need HireShield |
+|---|---|
+| 🎓 Students & recent graduates | High target rate, limited experience spotting scams |
+| 💼 Early-career professionals | Actively applying, often trusting of recruiter outreach |
+| 🔄 Career switchers | Unfamiliar with new industry norms — easier to deceive |
+| 🌍 Anyone applying online | Job search has moved online — so have the scams |
 
 ---
 
