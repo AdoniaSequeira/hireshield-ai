@@ -298,7 +298,7 @@ This confirmed the core design decision: **guidance matters more than detection 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/hireshield-ai.git
+git clone https://github.com/adoniasequeira/hireshield-ai.git
 cd hireshield-ai
 ```
 
